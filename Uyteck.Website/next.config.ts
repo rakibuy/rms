@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "localhost", port: "5001" },
       { protocol: "http", hostname: "localhost", port: "5000" },
+      { protocol: "https", hostname: "rms-api.uytechltd.com" },
     ],
   },
 };

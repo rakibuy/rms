@@ -97,7 +97,11 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowAll", policy =>
     {
         policy.WithOrigins("https://dailyenglishpractice.tech", "http://dailyenglishpractice.tech", "https://api.dailyenglishpractice.tech",
-                "http://api.dailyenglishpractice.tech", "http://localhost:4200", "https://localhost:4200", "http://localhost:3000")
+                "http://api.dailyenglishpractice.tech", "https://rms.uytechltd.com", "http://rms.uytechltd.com",
+                "https://rms-admin.uytechltd.com", "http://rms-admin.uytechltd.com",
+                "https://rms-api.uytechltd.com", "http://rms-api.uytechltd.com",
+                "https://rms-web.uytechltd.com", "http://rms-web.uytechltd.com",
+                "http://localhost:4200", "https://localhost:4200", "http://localhost:3000")
               .AllowAnyMethod()
               .AllowAnyHeader()
               .AllowCredentials(); // Required for SignalR
