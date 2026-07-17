@@ -1,0 +1,23 @@
+{
+    "version": "0.0.1",
+    "configurations": [
+        {
+            "name": "admin-panel",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": ["--prefix", "Uyteck.AdminPanel", "start"],
+            "port": 4200
+        },
+        {
+            "name": "web-api",
+            "runtimeExecutable": "dotnet",
+            "runtimeArgs": ["run", "--project", "Uyteck.WebAPI/Uyteck.WebAPI/Uyteck.WebAPI.csproj", "--no-build"],
+            "port": 5001
+        },
+        {
+            "name": "website",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": ["--prefix", "Uyteck.Website", "run", "dev"],
+            "port": 3000
+        }
+    ]
+}

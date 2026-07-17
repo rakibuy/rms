@@ -1,0 +1,64 @@
+# ASP.NET Core
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.user
+*.swp
+*.swo
+*~
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Entity Framework
+*.db
+*.db-shm
+*.db-wal
+
+# Application files
+appsettings.Development.json
+appsettings.Local.json
+
+# Logs
+logs/
+*.log
+
+# Upload folders
+uploads/
+temp/
+tmp/
+
+# IDE
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node (for Angular/TypeScript)
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+
+# Angular
+.angular/
+
+# Backup files
+*.bak
+*.backup

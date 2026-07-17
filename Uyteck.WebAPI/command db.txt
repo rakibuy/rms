@@ -1,0 +1,8 @@
+১ম বার Migration তৈরি করতে:
+
+cd D:\Project\common-projected\Uyteck.WebAPI
+
+dotnet ef migrations add InitialCreate --project Uyteck.Infrastructure --startup-project Uyteck.WebAPI
+
+Database Update করতে (migration apply):
+dotnet ef database update --project Uyteck.Infrastructure --startup-project Uyteck.WebAPI

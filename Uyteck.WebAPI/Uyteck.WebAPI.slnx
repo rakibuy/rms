@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Uyteck.Application/Uyteck.Application.csproj" />
+  <Project Path="Uyteck.Core/Uyteck.Core.csproj" />
+  <Project Path="Uyteck.Infrastructure/Uyteck.Infrastructure.csproj" />
+  <Project Path="Uyteck.WebAPI/Uyteck.WebAPI.csproj" />
+</Solution>

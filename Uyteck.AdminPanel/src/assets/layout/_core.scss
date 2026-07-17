@@ -1,0 +1,31 @@
+html {
+    height: 100%;
+    font-size: 14px;     // default (medium) — overridden by .app-fs-* classes below
+    line-height: 1.2;
+}
+
+// Font-size classes applied by LayoutService.applyFontSize().
+// Using !important so they survive PrimeNG's $t().use() which can replace
+// the element's entire style attribute and wipe out inline font-size.
+html.app-fs-small  { font-size: 13px !important; }
+html.app-fs-medium { font-size: 14px !important; }
+html.app-fs-large  { font-size: 16px !important; }
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: var(--text-color);
+    background-color: var(--surface-ground);
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+    text-decoration: none;
+}
+
+.layout-wrapper {
+    min-height: 100vh;
+}
